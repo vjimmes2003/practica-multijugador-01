@@ -1,0 +1,4 @@
+repository "practica-multijugador-01/practica-multijugador-01@1375861991386@cloud"
+  path "/"
+    br "/main"
+    co "/main"
